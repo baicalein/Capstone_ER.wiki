@@ -1,4 +1,4 @@
-Welcome to the Capstone_ER wiki!
+Welcome to the Capstone ER Resources wiki!
 
 Here you can find resources utilized throughout the course such as slide decks and reference materials.
 
