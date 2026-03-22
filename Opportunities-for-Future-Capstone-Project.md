@@ -4,8 +4,8 @@ The following initiatives were identified during the Spring 2026 founding semest
 **1. Multi-Tiered Environment Expansion (Workspaces B & C)**
 * Current State: Workspace A was developed as a "No-PHI" environment using synthetic FHIR data to establish the core agent logic.
 * Opportunity: Implementation of Workspaces B and C will move the project toward production readiness.
-** Workspace B: Integration of de-identified real-world data to test agent performance against "noisy" clinical records.
-** Workspace C: Transition to a fully HIPAA-compliant production environment, enabling the agent to handle Protected Health Information (PHI) with the necessary security controls.
+  * Workspace B: Integration of de-identified real-world data to test agent performance against "noisy" clinical records.
+  * Workspace C: Transition to a fully HIPAA-compliant production environment, enabling the agent to handle Protected Health Information (PHI) with the necessary security controls.
 
 **2. Transition to Live Clinical Data Streams**
 * Current State: The system currently pulls from a HAPI FHIR server populated with synthetic records.
@@ -22,8 +22,8 @@ The following initiatives were identified during the Spring 2026 founding semest
 **5. Multimodal Integration (Imaging and Notes)**
 * Current State: The agent primarily processes structured FHIR resources (Medications, Observations, Allergies).
 * Opportunity: As the project title suggests, the end goal is a multimodal agent. Future iterations could incorporate:
-** Unstructured Data: Using NLP to parse physician notes.
-** Imaging: Integrating metadata or radiology report summaries into the clinical snapshot.
+  * Unstructured Data: Using NLP to parse physician notes.
+  * Imaging: Integrating metadata or radiology report summaries into the clinical snapshot.
 
 **6. EHR Integration (SMART-on-FHIR)**
 * Current State: The project runs as a standalone implementation on a sponsor-managed server.
