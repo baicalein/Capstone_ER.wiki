@@ -14,7 +14,7 @@
 5.  Make sure all of the appropriate keys and information is saved in a .env in your working directory
 
 
-#Review Below information at a later time 
+# Review Below information at a later time 
 ## Langgraph Setup
  
 1.  look at trace stores and previous runs
