@@ -42,3 +42,80 @@
  
 1.  look at trace stores and previous runs
 2.  make an account
+
+1. Repository Initialization
+Clone or download the project files to your local machine. Open the project root directory in your preferred IDE, such as VS Code or JupyterLab.
+
+2. Environment Configuration
+Open a terminal window within your coding environment and install the required dependencies. It is recommended to use a virtual environment for this project.
+
+Windows Installation:
+
+Bash
+py -m pip install -r requirements.txt
+macOS and Linux Installation:
+
+Bash
+python3 -m pip install -r requirements.txt
+3. HAPI FHIR Server Deployment
+The system requires a running HAPI FHIR server to manage clinical resources. Ensure Docker is installed and running on your system.
+
+Execute the following commands to pull the latest image and start the container:
+
+Bash
+docker pull hapiproject/hapi:latest
+docker run -p 8080:8080 hapiproject/hapi:latest
+Verify the connection by following the detailed connection instructions located in the fhir_server directory.
+
+4. Data Ingestion and Validation
+Once the server is active, you must load the synthetic FHIR dataset into the HAPI environment.
+
+Navigate to the validation_pipeline directory.
+
+Ensure your data path is correctly pointed to the FHIR_updated-2-22-26 folder.
+
+Run the analysis tool to identify any missing references:
+
+Bash
+python missing_resource_analyzer.py
+Execute the cleaning and loading script:
+
+Bash
+python clean_load_fhir_dataset.py
+5. MCP Server Connectivity
+The Model Context Protocol (MCP) acts as the bridge between the orchestration layer and the FHIR resources.
+
+Navigate to the mcp_client folder.
+
+Follow the specific configuration steps provided in the local directory to establish the connection.
+
+6. Application Configuration
+Create a .env file in the project root directory to store your credentials. Refer to the template provided in the Architecture section of the main page for the required format.
+
+Windows:
+
+PowerShell
+new-item .env
+macOS and Linux:
+
+Bash
+touch .env
+7. Running the ER Snapshot Agent
+Open a new terminal window to execute the agent.
+
+Bash
+python run_er_snapshot.py
+Note: If package errors persist while the file is inside the notebooks folder, move run_er_snapshot.py to the main project directory to resolve pathing issues.
+
+Documentation Maintenance and README Updates
+The following items should be addressed in the next documentation sprint to ensure the repository remains user friendly for future cohorts:
+
+Command Formatting: Update the fhir_server README to consolidate the Docker pull and run commands into a single executable block.
+
+Troubleshooting Documentation: Add a note to the validation_pipeline README regarding command line formatting. Some terminal environments may require multi line commands to be condensed into a single line for successful execution.
+
+OS Specific Instructions: Standardize the .env creation instructions to include both touch for Linux and new-item for Windows users.
+
+Security Review: Evaluate the curl commands in the MCP client documentation to address potential security popups or permission issues during the initial connection.
+
+File Pathing: Clarify the root directory requirements for run_er_snapshot.py to prevent import errors common in notebook environments.
