@@ -38,29 +38,29 @@ This guide provides the necessary steps to deploy the local environment and run 
 * Clone or download the project files to your local machine. Open the project root directory in your preferred IDE, such as VS Code or JupyterLab.
 2. Environment Configuration
 * Open a terminal window within your coding environment and install the required dependencies. It is recommended to use a virtual environment for this project.
-** Windows Installation: py -m pip install -r requirements.txt
-** macOS and Linux Installation: python3 -m pip install -r requirements.txt
+  * Windows Installation: py -m pip install -r requirements.txt
+  * macOS and Linux Installation: python3 -m pip install -r requirements.txt
 3. HAPI FHIR Server Deployment
 * The system requires a running HAPI FHIR server to manage clinical resources. Ensure Docker is installed and running on your system.
 * Execute the following commands in your terminal to pull the latest image and start the container:
-** docker pull hapiproject/hapi:latest
-** docker run -p 8080:8080 hapiproject/hapi:latest
+  * docker pull hapiproject/hapi:latest
+  * docker run -p 8080:8080 hapiproject/hapi:latest
 * Verify the connection by following the detailed connection instructions located in the fhir_server directory.
 4. Data Ingestion and Validation
 * Once the server is active, you must load the synthetic FHIR dataset into the HAPI environment.
 * Navigate to the validation_pipeline directory and ensure your data path is correctly pointed to the FHIR_updated-2-22-26 folder. Run the analysis tool to identify missing references, then execute the cleaning and loading script:
-** python missing_resource_analyzer.py
-** python clean_load_fhir_dataset.py
-*** Note: If the code does not run successfully, ensure the command is entered as a single line in your terminal rather than being broken out into several lines.
+  * python missing_resource_analyzer.py
+  * python clean_load_fhir_dataset.py
+    * Note: If the code does not run successfully, ensure the command is entered as a single line in your terminal rather than being broken out into several lines.
 5. MCP Server Connectivity
 * The Model Context Protocol (MCP) acts as the bridge between the orchestration layer and the FHIR resources. Navigate to the mcp_client folder and follow the specific configuration instructions provided in the local Readme file.
 6. Application Configuration
 * Create a .env file in the project root directory to store your credentials. Refer to the template provided in the Architecture section of the main page for the required format.
-** Windows: new-item .env
-** macOS and Linux: touch .env
+  * Windows: new-item .env
+  * macOS and Linux: touch .env
 7. Running the ER Snapshot Agent
 * Open a new terminal window to execute the agent: python run_er_snapshot.py
-** Note: If errors occur despite the packages being installed, move this file out of the notebooks folder to the main project directory to resolve potential pathing issues.
+  * Note: If errors occur despite the packages being installed, move this file out of the notebooks folder to the main project directory to resolve potential pathing issues.
 
 ## Documentation Maintenance and README Updates
 * Command Formatting: Update the fhir_server README to consolidate the Docker pull and run commands into a single executable block.
