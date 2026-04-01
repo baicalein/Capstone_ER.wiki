@@ -1,9 +1,5 @@
 # Quick Start Guide
-## Getting Accustomed to the Project
- 
-1.  readme on main page 
-2.  review previous meeting files 
-3.  review final project submission documentation
+
  
 ## System Setup and Execution Guide
 
@@ -40,6 +36,12 @@ This guide provides the necessary steps to deploy the local environment and run 
 
 
 # Review Below information at a later time 
+## Getting Accustomed to the Project
+ 
+1.  readme on main page 
+2.  review previous meeting files 
+3.  review final project submission documentation
+
 ## Langgraph Setup
  
 1.  look at trace stores and previous runs
