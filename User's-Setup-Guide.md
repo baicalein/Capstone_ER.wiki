@@ -16,7 +16,7 @@ This guide provides the necessary steps to deploy the local environment and run 
     * `python clean_load_fhir_dataset.py`
     * *Note: Ensure these commands are entered as a single continuous line in the terminal to prevent parsing errors.*
 5. **MCP Server Connectivity:** Configure the Model Context Protocol (MCP) to bridge the orchestration layer and FHIR resources. Navigate to the `mcp_client` folder and follow the specific instructions provided in the local `README.md`.
-6. **Application Configuration:** Create a `.env` file in the project root to store your credentials, using the template provided in the Architecture section.
+6. **Application Configuration:** Create a `.env` file in the project root to store your credentials, using the template provided in the Architecture section on the main page Readme.
     * **Windows:** `new-item .env`
     * **macOS/Linux:** `touch .env`
 7. **Running the ER Snapshot Agent:** Open a new terminal window to execute the agent using `python run_er_snapshot.py`. 
