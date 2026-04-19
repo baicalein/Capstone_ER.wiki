@@ -15,16 +15,12 @@ The following initiatives were identified during the Spring 2026 founding semest
 * Current State: The current LangGraph workflow is a directed sequence ending in a generated snapshot.
 * Opportunity: Implementing "Interrupt" nodes within the graph to allow for clinician feedback. For example, the agent could pause to ask a physician: "I found conflicting allergy data in the records; which should I prioritize for this snapshot?" This ensures the AI remains a supportive tool rather than an autonomous decision-maker.
 
-**4. Advanced Observability & Long-Term Audit Compliance**
-* Current State: Traces are stored in LangSmith with a standard 14-day retention.
-* Opportunity: Extending trace storage to 400 days. While this increases cost, it is a critical requirement for healthcare auditing and "Post-Market Surveillance" of AI tools. This would allow researchers to review the logic behind a specific clinical suggestion made months prior, which is vital for legal and safety compliance.
-
-**5. Multimodal Integration (Imaging and Notes)**
+**4. Multimodal Integration (Imaging and Notes)**
 * Current State: The agent primarily processes structured FHIR resources (Medications, Observations, Allergies).
 * Opportunity: As the project title suggests, the end goal is a multimodal agent. Future iterations could incorporate:
   * Unstructured Data: Using NLP to parse physician notes.
   * Imaging: Integrating metadata or radiology report summaries into the clinical snapshot.
 
-**6. EHR Integration (SMART-on-FHIR)**
+**5. EHR Integration (SMART-on-FHIR)**
 * Current State: The project runs as a standalone implementation on a sponsor-managed server.
 * Opportunity: Developing the frontend components to allow the agent to be launched directly within an Electronic Health Record (EHR) system via the SMART-on-FHIR standard. This would place the AI agent directly into the clinician's existing workflow.
