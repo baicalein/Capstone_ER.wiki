@@ -11,7 +11,7 @@ This guide provides the necessary steps to deploy the local environment and run 
     * `docker pull hapiproject/hapi:latest`
     * `docker run -p 8080:8080 hapiproject/hapi:latest`
     * **Validation:** Verify the connection by following the detailed instructions located in the `fhir_server` directory.
-4. **Data Ingestion and Validation:** Load the synthetic FHIR dataset into the HAPI environment once the server is active. Navigate to the `validation_pipeline` directory, ensure your data path points to the `FHIR_updated-2-22-26` folder, and execute the following:
+4. **Data Ingestion and Validation:** Load the synthetic FHIR dataset into the HAPI environment once the server is active. Navigate to the `validation_pipeline` directory (inside the fhir_server folder), ensure your data path points to the `FHIR_updated-2-22-26` folder, and execute the following:
     * `python missing_resource_analyzer.py`
     * `python clean_load_fhir_dataset.py`
     * *Note: Ensure these commands are entered as a single continuous line in the terminal to prevent parsing errors.*
